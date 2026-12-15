@@ -24,7 +24,7 @@ function createParticles() {
    for (let i = 0; i < 20; i++) {
       const snowflake = document.createElement('div');
       snowflake.className = 'snowflake';
-      snowflake.textContent = '❄';
+      snowflake.textContent = '🌸';
       snowflake.style.left = Math.random() * 100 + '%';
       snowflake.style.animationDuration = (12.5 + Math.random() * 18.75) + 's';
       snowflake.style.animationDelay = Math.random() * 10 + 's';
