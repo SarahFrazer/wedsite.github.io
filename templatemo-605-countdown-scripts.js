@@ -34,10 +34,10 @@ function createParticles() {
    }
 }
 
-// Countdown Timer - Target: December 25, 2025 at 6:00 PM
+// Countdown Timer - Target: October 9th at 12:00 PM
 
 function updateCountdown() {
-   const christmas = new Date('December 25, 2025 18:00:00').getTime();
+   const christmas = new Date('October 09, 2027 12:00:00').getTime();
    const now = new Date().getTime();
    const distance = christmas - now;
 
